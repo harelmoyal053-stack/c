@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  output: "export",
+  basePath: "/c",
+  trailingSlash: true,
+  images: { unoptimized: true },
 };
 
 export default nextConfig;
